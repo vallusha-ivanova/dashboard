@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель мониторинга системы</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-tachometer-alt"></i> Панель мониторинга системы</h1>
+            <p class="subtitle">Управляйте виджетами и отслеживайте важные показатели</p>
+        </header>
+        
+        <div class="controls">
+            <div class="controls-left">
+                <button class="btn btn-primary" id="add-todo">
+                    <i class="fas fa-tasks"></i> Добавить список дел
+                </button>
+                <button class="btn btn-secondary" id="add-quote">
+                    <i class="fas fa-quote-right"></i> Добавить цитаты
+                </button>
+                <button class="btn btn-success" id="add-weather">
+                    <i class="fas fa-cloud-sun"></i> Добавить погоду
+                </button>
+                <button class="btn btn-info" id="add-stats">
+                    <i class="fas fa-chart-line"></i> Добавить статистику
+                </button>
+            </div>
+            <div class="controls-right">
+                <button class="btn btn-outline" id="clear-all">
+                    <i class="fas fa-trash"></i> Удалить все виджеты
+                </button>
+            </div>
+        </div>
+        
+        <div class="dashboard" id="dashboard">
+            <!-- Виджеты будут добавляться сюда -->
+            <div class="empty-state" id="empty-state">
+                <i class="fas fa-plus-circle"></i>
+                <h3>Нет виджетов</h3>
+                <p>Нажмите на одну из кнопок выше, чтобы добавить виджеты на панель</p>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <p>Практическое задание 2: Интерактивная панель управления UI-компонентами</p>
+            <p>Используются открытые API: OpenWeatherMap и Advice Slip</p>
+        </footer>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
